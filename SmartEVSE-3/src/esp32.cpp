@@ -3184,9 +3184,9 @@ void setup() {
     // the timer interrupt will be reset in the ISR.
     attachInterrupt(PIN_CP_OUT, onCPpulse, RISING);   
    
-    // Uart 1 is used for Modbus @ 9600 8E1
+    // Uart 1 is used for Modbus @ 9600 8N1
     RTUutils::prepareHardwareSerial(Serial1);
-    Serial1.begin(MODBUS_BAUDRATE, SERIAL_8E1, PIN_RS485_RX, PIN_RS485_TX);
+    Serial1.begin(MODBUS_BAUDRATE, SERIAL_8N1, PIN_RS485_RX, PIN_RS485_TX);
 
    
     //Check type of calibration value used to characterize ADC
